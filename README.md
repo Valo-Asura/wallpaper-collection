@@ -2,6 +2,12 @@
 
 Personal wallpaper collection for desktop theming.
 
+## Warning
+
+These wallpapers do not belong to me. I keep them here for personal entertainment and desktop customization use only.
+
+Credit goes to the original artists, authors, and copyright holders who created these works. If you own any item here and want it removed or credited differently, open an issue or contact me.
+
 ## Contents
 
 - Static wallpapers: PNG, JPG, JPEG, WEBP
