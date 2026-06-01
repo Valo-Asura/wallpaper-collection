@@ -10,7 +10,7 @@ Personal wallpaper collection for desktop theming.
 
 ## Stats
 
-- Files: 30
+- Wallpaper/media files: 29
 - Total size: about 215 MB
 - Largest file: `3794edc0cdc3448b9b6d8e15f31216c8.mp4` at about 58 MB
 
